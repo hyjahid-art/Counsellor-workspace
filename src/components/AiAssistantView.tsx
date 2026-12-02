@@ -178,6 +178,14 @@ export function AiAssistantView({ preselectedStudentId }: AiAssistantViewProps) 
         }),
       });
 
+      const contentType = res.headers.get('content-type') || '';
+      if (!contentType.includes('application/json')) {
+        setError(
+          'AI Assistant requires the Node.js server backend (/api/ai-assistant). Static hosting such as GitHub Pages runs all CRM features locally but does not execute server API routes.'
+        );
+        return;
+      }
+
       const data = await res.json();
       if (!res.ok) {
         setError(data.error || 'Failed to generate AI response.');

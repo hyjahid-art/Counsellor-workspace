@@ -11,6 +11,9 @@ import {
   UserAccount,
 } from '../types/crm';
 import { addDaysISO, getTodayISO } from '../utils/crmRules';
+import avatarSuperAdmin from '../assets/images/avatar_super_admin_1796248308141.jpg';
+import avatarCounsellor from '../assets/images/avatar_counsellor_1796248308940.jpg';
+import avatarReviewer from '../assets/images/avatar_reviewer_1796248308977.jpg';
 
 export interface WorkspaceState {
   organization: OrganizationSettings;
@@ -113,7 +116,7 @@ export function createInitialWorkspaceState(): WorkspaceState {
       email: 'ananya.verma@meridianglobal.edu',
       role: 'super_admin',
       title: 'Managing Director',
-      avatarUrl: '/src/assets/images/avatar_super_admin_1796248308141.jpg',
+      avatarUrl: avatarSuperAdmin,
       active: true,
     },
     {
@@ -122,7 +125,7 @@ export function createInitialWorkspaceState(): WorkspaceState {
       email: 'rohan.k@meridianglobal.edu',
       role: 'counsellor',
       title: 'Senior Education Counsellor (UK & Europe)',
-      avatarUrl: '/src/assets/images/avatar_counsellor_1796248308940.jpg',
+      avatarUrl: avatarCounsellor,
       active: true,
     },
     {
@@ -131,7 +134,7 @@ export function createInitialWorkspaceState(): WorkspaceState {
       email: 'meilin.chen@meridianglobal.edu',
       role: 'reviewer',
       title: 'Admissions & Document Compliance Lead',
-      avatarUrl: '/src/assets/images/avatar_reviewer_1796248308977.jpg',
+      avatarUrl: avatarReviewer,
       active: true,
     },
     {
